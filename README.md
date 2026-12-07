@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Northstar Academy — Static Web App
 
 A sample school dashboard for learning frontend development and, later, backend APIs, PostgreSQL, Docker, Docker Compose, and Jenkins.
@@ -28,3 +29,7 @@ py -m http.server 8000
 
 ## Important
 This is a static frontend demo. All displayed information is sample data. The Add Student interaction changes the page in memory only; refreshing resets it. There is no backend or database yet. We will add those later as part of the learning project.
+=======
+# NorthwestApp
+NorthwestApp
+>>>>>>> 0d369eefbb6cc438925d3fe30b231293874ca31a
