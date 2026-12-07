@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northstar Academy | Dashboard</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="logo">N</span><span><b>Northstar</b><small>ACADEMY</small></span></div>
+  <p class="label">WORKSPACE</p>
+  <nav><a class="active" href="#dashboard">▦ &nbsp; Dashboard</a><a href="#students">♙ &nbsp; Students</a><a href="#courses">▤ &nbsp; Courses</a><a href="#attendance">◷ &nbsp; Attendance</a><a href="#reports">▥ &nbsp; Reports</a></nav>
+  <div class="profile"><span class="avatar">AM</span><span><b>Alex Morgan</b><small>Administrator</small></span></div>
+</aside>
+<main id="dashboard">
+<header><button id="menu" aria-label="Open menu">☰</button><span>Workspace / <b>Dashboard</b></span><span id="date"></span></header>
+<section class="welcome"><div><p class="label">YOUR SCHOOL AT A GLANCE</p><h1>Good morning, Alex <span>✦</span></h1><p class="muted">Here’s what’s happening at Northstar Academy today.</p></div><button class="primary" id="openForm">＋ Add student</button></section>
+<section class="stats">
+ <article><span>Total students</span><strong id="count">1,248</strong><small class="green">↑ 8.2% <i>from last term</i></small></article>
+ <article><span>Attendance today</span><strong>94.6%</strong><small class="green">↑ 2.4% <i>from yesterday</i></small></article>
+ <article><span>Active courses</span><strong>32</strong><small>Across 6 departments</small></article>
+ <article><span>Fees collected</span><strong>$84,250</strong><small class="green">↑ 5.1% <i>this month</i></small></article>
+</section>
+<section class="columns">
+ <article class="panel" id="attendance"><div class="panel-title"><div><h2>Attendance overview</h2><p class="muted">Daily student attendance this week</p></div><span class="chip">This week⌄</span></div>
+ <div class="legend"><span>● Present</span><span>● Absent</span></div><div class="chart">
+ <div class="yaxis"><span>100%</span><span>75%</span><span>50%</span><span>25%</span><span>0%</span></div>
+ <div class="bars"><div class="barbox"><div class="bar" style="height:88%"></div><small>Mon</small></div><div class="barbox"><div class="bar" style="height:92%"></div><small>Tue</small></div><div class="barbox"><div class="bar" style="height:85%"></div><small>Wed</small></div><div class="barbox"><div class="bar" style="height:95%"></div><small>Thu</small></div><div class="barbox"><div class="bar" style="height:90%"></div><small>Fri</small></div></div></div></article>
+ <article class="panel" id="courses"><div class="panel-title"><div><h2>Today's schedule</h2><p class="muted">Monday, October 21</p></div><a href="#courses">View all</a></div>
+ <div class="schedule"><div><time>08:30<br>AM</time><i class="blue"></i><section><b>Mathematics</b><p>Grade 10 · Room 204</p><small>Mr. James Wilson</small></section></div><div><time>10:00<br>AM</time><i class="purple"></i><section><b>Science</b><p>Grade 9 · Lab 02</p><small>Ms. Sarah Lee</small></section></div><div><time>11:30<br>AM</time><i class="orange"></i><section><b>English Literature</b><p>Grade 11 · Room 108</p><small>Mrs. Olivia Brown</small></section></div><div><time>01:00<br>PM</time><i class="green-bg"></i><section><b>Computer Science</b><p>Grade 12 · Lab 01</p><small>Mr. Daniel Kim</small></section></div></div></article>
+</section>
+<section class="panel students" id="students"><div class="panel-title"><div><h2>Recently added students</h2><p class="muted">Keep track of new enrollments</p></div><a href="#students">View all students →</a></div>
+<div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>STUDENT ID</th><th>GRADE</th><th>ENROLLMENT DATE</th><th>STATUS</th></tr></thead><tbody id="studentRows">
+<tr><td><b class="person"><i>JD</i> Jordan Davis</b></td><td>NS-2024-081</td><td>Grade 10</td><td>Oct 18, 2024</td><td><em>Active</em></td></tr>
+<tr><td><b class="person"><i>EW</i> Emma Wilson</b></td><td>NS-2024-080</td><td>Grade 9</td><td>Oct 17, 2024</td><td><em>Active</em></td></tr>
+<tr><td><b class="person"><i>LM</i> Liam Martinez</b></td><td>NS-2024-079</td><td>Grade 12</td><td>Oct 16, 2024</td><td><em class="pending">Pending</em></td></tr>
+</tbody></table></div></section>
+<footer>© 2024 Northstar Academy · Frontend learning project</footer>
+</main>
+<dialog id="studentDialog"><form id="studentForm"><h2>Add a student details</h2><p class="muted">Add a sample student to the dashboard.</p><label for="name">Full name</label><input id="name" required placeholder="e.g. Taylor Johnson"><label for="grade">Grade</label><select id="grade"><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select><div class="actions"><button type="button" class="secondary" id="cancel">Cancel</button><button class="primary">Add student</button></div></form></dialog>
+<script src="app.js"></script></body></html>
