@@ -1,0 +1,28 @@
+echo =================================
+echo NORTHWEST ACADEMY BUILD
+echo =================================
+
+echo Checking website files...
+
+if exist index.html (
+    echo SUCCESS: index.html found
+) else (
+    echo ERROR: index.html missing
+    exit /b 1
+)
+
+if exist styles.css (
+    echo SUCCESS: styles.css found
+) else (
+    echo ERROR: styles.css missing
+    exit /b 1
+)
+
+if exist app.js (
+    echo SUCCESS: app.js found
+) else (
+    echo ERROR: app.js missing
+    exit /b 1
+)
+
+echo All website files are present.
